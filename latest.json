@@ -1,11 +1,14 @@
 {
-  "version": "1.2.2",
-  "build": 154,
-  "url": "https://github.com/yct0914/jotter-releases/releases/download/v1.2.2/Jotter-1.2.2.zip",
-  "sha256": "b25bd51eebad143047eb0ef2d2ac24d289a9aaf6cb5dd7486bc322ac3c77d531",
-  "size": 17946946,
+  "version": "1.2.3",
+  "build": 164,
+  "url": "https://github.com/yct0914/jotter-releases/releases/download/v1.2.3/Jotter-1.2.3.zip",
+  "sha256": "0e74bfd64f639e6c4c6744c5ff5adb2afed8ac15dd22e9475eb536e9425f6c49",
+  "size": 17945854,
   "minSystem": "13.0",
   "notes": [
-    "写评论时用输入法打字，回车只把字打出来，不再直接把评论加上（公式、替换框同样修好）"
+    "Markdown 文档视图支持 `<details>` 和 `<summary>` 折叠区，展开后可照常阅读和编辑里面的表格。",
+    "AI 读取评论时保留拷贝状态。在 Jotter 里主动拷贝后才显示「已拷贝」。",
+    "评论可以贴图，已拷贝的评论可以隐藏和重新展开。文档从磁盘重新载入时，评论会按引用原文重新找位置。",
+    "Markdown 表格按内容调整列宽，超出窗口可以横向滚动，也可以拖动列边界。"
   ]
 }
