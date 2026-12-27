@@ -1,14 +1,14 @@
 {
-  "version": "1.2.3",
-  "build": 164,
-  "url": "https://github.com/yct0914/jotter-releases/releases/download/v1.2.3/Jotter-1.2.3.zip",
-  "sha256": "0e74bfd64f639e6c4c6744c5ff5adb2afed8ac15dd22e9475eb536e9425f6c49",
-  "size": 17945854,
+  "version": "1.3.0",
+  "build": 165,
+  "url": "https://github.com/yct0914/jotter-releases/releases/download/v1.3.0/Jotter-1.3.0.zip",
+  "sha256": "fb7d99443a1bda19a35d9359e41867d763a465be0b2ee556360128058666b9ab",
+  "size": 17858191,
   "minSystem": "13.0",
   "notes": [
-    "Markdown 文档视图支持 `<details>` 和 `<summary>` 折叠区，展开后可照常阅读和编辑里面的表格。",
-    "AI 读取评论时保留拷贝状态。在 Jotter 里主动拷贝后才显示「已拷贝」。",
-    "评论可以贴图，已拷贝的评论可以隐藏和重新展开。文档从磁盘重新载入时，评论会按引用原文重新找位置。",
-    "Markdown 表格按内容调整列宽，超出窗口可以横向滚动，也可以拖动列边界。"
+    "新增十套主题：石墨、铅字、素描、水墨、蓝晒、线装、潮汐、剪纸、信笺和粉笔。每套都能选浅色、深色或跟随系统。",
+    "点右上角半黑半白的圆，移动鼠标或按上下键预览。单击或按回车确认，按 Esc 取消。也可以在「设置 → 通用」里看缩略图选主题。",
+    "在 Markdown 文档里换主题，读到的段落、还没写完的评论和手动调过的列宽都会保留。",
+    "升级后沿用原来的字体。想让原文字体随主题变化，在「设置 → 编辑器」里选「跟随主题」。"
   ]
 }
